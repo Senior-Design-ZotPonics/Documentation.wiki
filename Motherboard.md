@@ -59,7 +59,7 @@ Table 5: Pin Connections for Lights
 | pin 26| fan signal |
 
 Table 6: Pin Connections for Fans 
-
+![]
 # ** NOTE: put image of T-Cobbler on google drive here **
 # II. Motor Driver Board
 The Motor driver board consists of 2 motor drivers, four 0.1 uF capacitors, and wiring connections.
@@ -70,6 +70,7 @@ The Motor driver board consists of 2 motor drivers, four 0.1 uF capacitors, and 
 | Black | Ground |
  There are two motor drivers because one motor driver will control two fans while the other motor driver will control one pump. 
  ![](https://github.com/Senior-Design-ZotPonics/Documentation/blob/master/Motor%20Driver%20Connections.PNG)
+Figure ?: Motor Driver Board 
  ** NOTE:update which motor driver truth table is for the pump vs the 2 fans. 
  ** NOTE: put picture of motor driver board here **
  
