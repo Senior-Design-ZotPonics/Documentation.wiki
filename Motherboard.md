@@ -69,7 +69,7 @@ The Motor driver board consists of 2 motor drivers, four 0.1 uF capacitors, and 
 | Yellow | Signal |
 | Black | Ground |
  There are two motor drivers because one motor driver will control two fans while the other motor driver will control one pump. 
- 
+ ![](https://github.com/Senior-Design-ZotPonics/Documentation/blob/master/Motor%20Driver%20Connections.PNG)
  ** NOTE:update which motor driver truth table is for the pump vs the 2 fans. 
  ** NOTE: put picture of motor driver board here **
  
