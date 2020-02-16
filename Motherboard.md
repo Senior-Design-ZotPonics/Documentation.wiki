@@ -12,7 +12,9 @@ The Motherboard consists of a T-Cobbler, motor driver boards, 0.1 microfarad cap
   - Motor driver: used to control the motor and handle back emf
   - capacitors (0.1 uF): used to filter out AC components
 
-** NOTE: Insert final image of Motherboard with the connections **
+
+<img src="https://github.com/Senior-Design-ZotPonics/Documentation/blob/master/IMG_7444.HEIC" alt="alt text" width="400" height="400">
+
 Figure 1: On the left of the Motherboard is the T-Cobbler and on the right is the motor driver
 
 # I. T-Cobbler
@@ -59,7 +61,11 @@ Table 5: Pin Connections for Lights
 | pin 26| fan signal |
 
 Table 6: Pin Connections for Fans 
-![]
+
+<img src="https://github.com/Senior-Design-ZotPonics/Documentation/blob/master/T-Cobbler1.jpg" alt="alt text" width="400" height="400">
+<img src="https://github.com/Senior-Design-ZotPonics/Documentation/blob/master/T-Cobbler2.jpg" alt="alt text" width="400" height="400">
+
+Figure 2: T-Cobbler soldered onto Prototyping Board 
 # ** NOTE: put image of T-Cobbler on google drive here **
 # II. Motor Driver Board
 The Motor driver board consists of 2 motor drivers, four 0.1 uF capacitors, and wiring connections.
@@ -72,8 +78,8 @@ The Motor driver board consists of 2 motor drivers, four 0.1 uF capacitors, and 
  ![](https://github.com/Senior-Design-ZotPonics/Documentation/blob/master/Motor%20Driver%20Connections.PNG)
 Figure ?: Motor Driver Board 
  ** NOTE:update which motor driver truth table is for the pump vs the 2 fans. 
- ** NOTE: put picture of motor driver board here **
  
- The logic of the motor driver is shown in the truth table below:
- ** NOTE: put motor driver truth table here **
+The logic of the motor driver is shown in the truth table below:
+![](https://github.com/Senior-Design-ZotPonics/Documentation/blob/master/Truth%20Table%20for%20Motor%20Driver.PNG) 
+Figure 3: Motor Driver Truth 
 
