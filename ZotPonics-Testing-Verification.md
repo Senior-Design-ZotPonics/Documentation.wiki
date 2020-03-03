@@ -6,6 +6,7 @@ This document is used to test a completed ZotPonics System. The following sectio
 ## API Testing
 
 **Testing POST**
+
 To test all the API's **POST** functionalities, run the following code: `pythonanywhereTest.py`
 
 This script simply tests each POST API function. This includes:
@@ -17,6 +18,7 @@ This script simply tests each POST API function. This includes:
 If it is not working make sure you have set-up your pythonanywhere configurations properly. You can refer to this wiki here:[ZotPonics API Documentation](https://github.com/Senior-Design-ZotPonics/ZotPonicsRaspPi/wiki/ZotPonics-API-Documentation)
 
 **Testing GET**
+
 To test all the API's **GET** functionalities, test each GET API function by accessing each of the following URLs on a web browser:
 - *YOUR_URL*/recentsensordata
 - *YOUR_URL*/add-lastwatered-data
