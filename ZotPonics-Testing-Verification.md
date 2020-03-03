@@ -1,6 +1,6 @@
 # ZotPonics Testing Verification
 
-This document is used to test a completed ZotPonics System. The following sections to test include (1) **API**, (2) **Sensor and Actuator Activation**, (3) **System**
+This document is used to test a completed ZotPonics System. The following sections to test include (1) **API**, (2) **Sensor and Actuator Activation**, (3) **System**, (4) **Electrical**
 
 
 ## API Testing
@@ -26,7 +26,7 @@ To test all the API's **GET** functionalities, test each GET API function by acc
 You should be able to see the raw JSON data retrieved from the API.
 
 ## Sensors and Actuator Activation 
-To test the
+To test the sensor and actuator Activation. 
 
 ## You're Done!
 :tada::fireworks:
