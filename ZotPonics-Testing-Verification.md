@@ -31,7 +31,20 @@ You should be able to see the raw JSON data retrieved from the API.
 To test the sensor and actuator activation, please refer to the following: [Sensor & Actuator Testing](https://github.com/Senior-Design-ZotPonics/ZotPonicsRaspPi/wiki/Sensor-Testing)
 
 ## System Testing
+To test all the system functionalities, perform the following using `ZotPonics_raspi.py`:
 
+The ZotPonics.run() function has parameters allowing sensor data to be simulated. Simulated sensor data can be used to test the system design logic and ensure that the appropriate actuators are activated based on certain sensor data. More information can be found here: [ZotPonics Class Documentation](https://github.com/Senior-Design-ZotPonics/ZotPonicsRaspPi/wiki/ZotPonics-Class-Documentation)
+
+ZotPonics.run() also contains a parameter to activate Demo Mode. In demo mode, the user will be able to toggle each actuator in the system through the API (*YOUR_URL*/userdemo).
+
+Each actuator may also be tested individually through their respective functions:
+- runFan()
+- stopFan()
+- openVent()
+- closeVent()
+- dispenseWater()
+- turnOnLight()
+- turnOffLight()
 
 ## You're Done!
 :tada::fireworks:
