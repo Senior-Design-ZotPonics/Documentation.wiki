@@ -30,6 +30,7 @@ You should be able to see the raw JSON data retrieved from the API.
 ## Sensors and Actuator Activation 
 To test the sensor and actuator activation, please refer to the following: [Sensor & Actuator Testing](https://github.com/Senior-Design-ZotPonics/ZotPonicsRaspPi/wiki/Sensor-Testing)
 
+
 ## System Testing
 To test all the system functionalities, perform the following using `ZotPonics_raspi.py`:
 
