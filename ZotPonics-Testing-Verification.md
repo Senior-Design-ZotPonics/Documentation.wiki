@@ -30,7 +30,9 @@ You should be able to see the raw JSON data retrieved from the API.
 ## Sensors and Actuator Activation 
 To test the sensor and actuator activation, please refer to the following: [Sensor & Actuator Testing](https://github.com/Senior-Design-ZotPonics/ZotPonicsRaspPi/wiki/Sensor-Testing)
 
+To test the sensor and actuators activation, check the current and voltage through the humidity/temperature sensors, ultrasonic sensors, and fans. 
 
+The purpose of this is to make sure that the individual components are properly powered before putting it all together. Using a multimeter, we can check the components are being powered as expected. 
 ## System Testing
 To test all the system functionalities, perform the following using `ZotPonics_raspi.py`:
 
