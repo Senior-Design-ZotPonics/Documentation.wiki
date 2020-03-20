@@ -1,9 +1,4 @@
-
-# The Motherboard
-
-[![N|Solid](https://cldup.com/dTxpPi9lDf.thumb.png)](https://nodesource.com/products/nsolid)
-
-[![Build Status](https://travis-ci.org/joemccann/dillinger.svg?branch=master)](https://travis-ci.org/joemccann/dillinger)
+# The Circuit
 
 # Motherboard
 The Motherboard consists of a T-Cobbler, motor driver boards, 0.1 microfarad capacitors, and wires to make the connections. All these components will be soldered onto a prototyping board to make efficient use of space. 
